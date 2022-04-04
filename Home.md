@@ -1,1 +1,1 @@
-Welcome to the SpringCloudLearn wiki!
+[TOC]Welcome to the SpringCloudLearn wiki!
